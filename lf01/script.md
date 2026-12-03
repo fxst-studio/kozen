@@ -24,7 +24,7 @@ You're a scammer. By sixty, you'll have sold a box that prints money… a clock 
 One man will lose his money at every single level.
 > ZENIBAKO (reuse z1): My money!
 *Close-up: the coin spinning in slow motion, one face only. Snow. A huge old hand closes on it (G4).*
-And this coin? It lands heads. Every time. Tonight, a cop finally catches it in midair.
+And this coin? It lands heads. Every time. Until the night a cop catches it in midair.
 *Smash cut to the Level 1 v3 opening.*
 
 ## LEVEL 1 — THE STREET KID (age 14) · shell game
@@ -37,15 +37,14 @@ And this coin? It lands heads. Every time. Tonight, a cop finally catches it in 
 > k5 And Inspector Mokume lifts your hand.
 
 Mokume squeezes. The ball drops from between your fingers and bounces on the crate. Everybody stares.
-Poor Mr. Zenibako. In Japanese, his name means "money box".
-You're fourteen years old. One trick, one pair of red sneakers, and one coin.
-*Close-up: the coin on Kozen's thumb.*
-You found it in a gutter behind the fish market. Probably fake. You keep it anyway.
 "Heads, I run."
 It lands heads.
 You run.
 *Chase through the market; Mokume's long coat, one step too slow; laundry lines.*
 Mokume is very tall, and very slow around corners. You lose him in the laundry lines. From now on, he'll always be one minute behind you.
+You're fourteen years old. One trick, one pair of red sneakers, and one coin.
+*Close-up: the coin on Kozen's thumb.*
+You found it in a gutter behind the fish market. Probably fake. You keep it anyway.
 The tell: if a street game looks easy to win, the winners are part of the game. Those two lucky winners before him? Your friends. Their winnings were your money all along.
 *Freeze on the two "winners" winking.*
 Everyone thinks the coin is lucky. You let them.
@@ -104,6 +103,7 @@ You are twenty-two, Velvetta's newest student, and this is her favorite lesson: 
 You show Mr. Zenibako. He puts in a hundred-dollar bill. Six hours later, two bills come out.
 *Zenibako holding two bills up to the light, tears of joy.*
 They're real. Because you hid real bills inside before he came.
+Mr. Zenibako. In Japanese, his name means "money box". And now he's buying one.
 He buys the box for fifty thousand dollars. He feeds it for a week. Then the hidden bills run out, and the box prints blank paper.
 > ZENIBAKO: My money!
 A real con man named Victor Lustig reportedly sold boxes like this in the 1920s. Remember that name. He comes back.
@@ -121,13 +121,13 @@ Level five. The crew. This time, you build a whole fake world.
 In one weekend, an empty warehouse becomes a betting parlor. Real boards. Real phones. Twenty customers, all paid actors, all cheering.
 *The empty warehouse, then the same room full: boards, clerks, cigar smoke, a ticker.*
 Everything is fake except the mark. That's what con men call the victim.
-You are twenty-five, and Velvetta's whole crew works for you tonight. Real con men called this "the big store": a whole fake betting parlor, built for one single victim.
+You are twenty-five, and Velvetta's whole crew works for you tonight. Con men called it "the big store."
 Hollywood later turned it into *The Sting*. Best Picture, 1974.
 You tell Zenibako your cousin at the telegraph office holds the race results for three minutes. Long enough to bet on a horse that has already won.
 *Kozen whispering in Zenibako's ear; Zenibako's eyes turning into gold coins.*
 You let him win. Small, then bigger. The crowd cheers. Tetsu brings him tea, sipping from his tiny pink cup.
 Then: "Today, bet it all."
-He bets it all. The horse loses.
+He bets it all. Your "cousin" gave him the wrong horse. On purpose. It loses.
 *The whole crowd stops cheering at once.*
 > ZENIBAKO: My money!
 By morning, it's an empty warehouse again.
@@ -208,9 +208,9 @@ You knew. You always knew. You never told a soul. Not even Tetsu.
 "Forty-six years," he says, "and you never once flipped a fair coin."
 "Neither did anyone I ever met, Inspector."
 He laughs. First time you've ever heard it. He pays for the noodles. Exact change.
-Then he puts the handcuffs on the counter, next to your tea. Not on you. Next to you.
+Then he puts the handcuffs on the counter, next to your tea. In a tiny pink cup. Not on you. Next to you.
 *The handcuffs beside the tiny pink teacup.*
-He walks out into the snow, and on his way, he flicks your coin into the gutter.
+He walks out into the snow, and on his way, he flicks your coin into the gutter. It rolls downhill, toward the fish market.
 *The coin spinning down a storm drain grate; fade.*
 *Daylight. A city street. A kid sets three cups on a crate. In the gutter behind the fish market, a gold coin glints.*
 Somewhere, right now, a kid sets three cups on a crate. A gold coin is lying in a gutter behind the fish market.

@@ -12,27 +12,12 @@
  {
   "id": "LC_03",
   "voice": "will",
-  "text": "[mischievously] And this coin? It lands heads. Every time. Tonight, a cop finally catches it in midair."
+  "text": "[mischievously] And this coin? It lands heads. Every time. Until the night a cop catches it in midair."
  },
  {
   "id": "L1_01",
   "voice": "will",
   "text": "Mokume squeezes. The ball drops from between your fingers and bounces on the crate. Everybody stares."
- },
- {
-  "id": "L1_01b",
-  "voice": "will",
-  "text": "[mischievously] Poor Mr. Zenibako. In Japanese, his name means \"money box\"."
- },
- {
-  "id": "L1_02",
-  "voice": "will",
-  "text": "You're fourteen years old. One trick, one pair of red sneakers, and one coin."
- },
- {
-  "id": "L1_03",
-  "voice": "will",
-  "text": "You found it in a gutter behind the fish market. Probably fake. You keep it anyway."
  },
  {
   "id": "L1_04",
@@ -53,6 +38,16 @@
   "id": "L1_07",
   "voice": "will",
   "text": "Mokume is very tall, and very slow around corners. You lose him in the laundry lines. From now on, he'll always be one minute behind you."
+ },
+ {
+  "id": "L1_02",
+  "voice": "will",
+  "text": "You're fourteen years old. One trick, one pair of red sneakers, and one coin."
+ },
+ {
+  "id": "L1_03",
+  "voice": "will",
+  "text": "You found it in a gutter behind the fish market. Probably fake. You keep it anyway."
  },
  {
   "id": "L1_08",
@@ -210,6 +205,11 @@
   "text": "They're real. Because you hid real bills inside before he came."
  },
  {
+  "id": "L1_01b",
+  "voice": "will",
+  "text": "[mischievously] Mr. Zenibako. In Japanese, his name means \"money box\". And now he's buying one."
+ },
+ {
   "id": "L4_05",
   "voice": "will",
   "text": "He buys the box for fifty thousand dollars. He feeds it for a week. Then the hidden bills run out, and the box prints blank paper."
@@ -252,7 +252,7 @@
  {
   "id": "L5_03",
   "voice": "will",
-  "text": "You are twenty-five, and Velvetta's whole crew works for you tonight. Real con men called this \"the big store\": a whole fake betting parlor, built for one single victim."
+  "text": "You are twenty-five, and Velvetta's whole crew works for you tonight. Con men called it \"the big store.\""
  },
  {
   "id": "L5_03b",
@@ -277,7 +277,7 @@
  {
   "id": "L5_07",
   "voice": "will",
-  "text": "He bets it all. The horse loses."
+  "text": "He bets it all. Your \"cousin\" gave him the wrong horse. On purpose. It loses."
  },
  {
   "id": "L5_08",
@@ -537,12 +537,12 @@
  {
   "id": "L8_21",
   "voice": "will",
-  "text": "Then he puts the handcuffs on the counter, next to your tea. Not on you. Next to you."
+  "text": "Then he puts the handcuffs on the counter, next to your tea. In a tiny pink cup. Not on you. Next to you."
  },
  {
   "id": "L8_22",
   "voice": "will",
-  "text": "[softly] He walks out into the snow, and on his way, he flicks your coin into the gutter."
+  "text": "[softly] He walks out into the snow, and on his way, he flicks your coin into the gutter. It rolls downhill, toward the fish market."
  },
  {
   "id": "L8_23",
