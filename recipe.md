@@ -1,0 +1,103 @@
+# Kozen Flip: production recipe (the one page to follow)
+
+Approved model: **Level 1 v2** ("J'adore… on a notre ligne directrice", Ryan, 2026-12-03 05:42Z). Level 1 v3 is the real Level 1 of the long video LF01 "Every Level of a Con Artist". Code and assets: `/mnt/project-files/anime-test/level1v2/` (render3.py, coin.py). Legion copy: `Desktop\Kozen\level1v2`.
+
+## 1. Format
+- Long video in 16:9 (1920x1080, 30 fps), cut into Shorts later.
+- Second-person narration ("you"), one level per chapter. Each level is a short story: setup, trick, payoff, then the catch that leads to the next level.
+- Pace: one new image or a new movement at least every 2 to 3 s. No still image held for more than 2 s without movement (zoom, lip flap, or a Grok clip).
+
+## 2. Look
+- Anime cel style, night neon alley, drawn by Gemini in Ryan's chat "Ren Character Design" (his Google AI Pro account; never open his other chats).
+- Fixed cast:
+  - Kozen: black hair with a gold streak, white jacket, black T-shirt, gold diamond pin, gold coin.
+  - Inspector Mokume: green coat, hat, cigarette, handcuffs.
+  - Madame Velvetta.
+  - Pinky Tetsu.
+  - Mr. Zenibako: bald, gold suit, ONE monocle on a chain, curl on top of his head, gold briefcase.
+- Talking shots: a closed-mouth and open-mouth image pair. Only the mouth area is swapped (`mouth_patch`), driven by the voice's volume.
+
+## 3. Check every image (Ryan's rule, 05:33Z)
+Before using any Gemini image, check:
+- same face and hair as the character sheet;
+- the coin is visible when the story needs it;
+- hands have five fingers;
+- no stray text;
+- **no duplicated props**. For example, Zenibako's double monocle was caught in v3 and fixed with a Gemini edit.
+
+Fix a failing image with a targeted Gemini edit ("keep everything identical, fix only X"). List every reject in the delivery.
+
+## 4. Movement (Grok, X Premium account)
+- Route: show the image full-screen in the Gemini tab, take a screenshot, drop it on the grok.com composer, then send "Make a 6-second HD 720p video from this exact image (keep the anime style, character design and framing exactly)…" plus the action, "No text", and the constraint that matters ("only one monocle", "hands keep five fingers").
+- Output is 1344x672 (2:1). Crop the centre to 16:9 with `crop=1194:672:75:0`, upscale with lanczos plus a light unsharp, set fps to 30, and save as frames in `grok/<shot>/`.
+- Check every clip at 6 fps: face stable, no warping, props stay put. Use only the clean part of the clip.
+- Use Grok for action beats (coin flip, shout, reveal). Use pan and zoom on Gemini images for the rest.
+
+## 5. Voice (ElevenLabs, eleven_v3)
+- Narrator / Kozen: **Will** `bIHbv24MWmeRgasZH58o`, approved by Ryan ("jadore"). Settings: stability 0.35, similarity 0.70, style 0.45. Use audio tags like [mischievously] and [beat].
+- Zenibako: **Bill** `pqHfZKP75CvOlQylNhV4`.
+- Post-processing: trim silences, then atempo 1.1. Verify every line with speech-to-text before the mix.
+- Voice verdict (v3): keep Will. Level 1 runs at about 120 words a minute of speech, which leaves room for the gags. Do not go faster than atempo 1.15, or the sly tone is lost.
+
+## 6. Signature: the LEVEL coin
+- `coin.py`: gold oval koban coin with a metal gradient, bevelled rim, embossed "LEVEL" and number, gold glow and shadow.
+- At the start of each level, the coin spins in big at the centre (0.9 s, screen dimmed), then flies to the top-left corner badge (centre 165,165, height 150).
+- In the corner it sways gently, bobs 4 px, and a glint sweeps across every 4 s.
+- At the end of a level, it flips to the next number with a bounce.
+- Running gag (long-video script): Kozen always calls "Heads" and it always lands heads, because his coin has two heads (revealed at the end). Whenever **Kozen's coin** is shown in close-up, show only one face. The LEVEL badge is a separate graphic and is not that coin.
+
+## 7. Captions
+- One line, in ONE fixed place: bottom centre, y = 968.
+- Poppins ExtraBold 78 px, white with a 9 px dark outline. Words pop in (scale 1.3 to 1 over 0.16 s).
+- The key word is gold (255,205,60). Two to four words per caption, the punch words only, not the full sentence.
+
+## 8. Sound
+- Voice bus +1.6. One music track at 0.30 with fades.
+- Effects on the beats: whoosh on the coin, ding when it lands, impact on the shout, record scratch on the catch.
+- Loudness: loudnorm I=-14, TP=-1.
+- Music licence: Epidemic currently covers Pepper Digs only. Confirm the licence for this channel before publishing.
+
+## 9. Layers for the long edit
+`render3.py` has three modes, set with the LAYER environment variable:
+- `LAYER=full`: the finished picture.
+- `LAYER=plate`: picture only, with no captions and no badge.
+- `LAYER=overlay`: captions and badge as transparent PNGs.
+
+This lets the long edit retime or reuse the coin and captions on their own.
+
+## 10. Render and QA (renders on Ryan's Legion only)
+1. Render frames: `python3 render3.py out` in two parallel workers (`START=0 STEP=2`, `START=1 STEP=2`), in the foreground with `timeout 170`. Run again to fill any missing frames, since existing frames are skipped.
+2. Mix with `mix.sh`, then encode with `ffmpeg -framerate 30 -i out/f%04d.jpg -i mix.wav -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest`.
+3. QA before delivery:
+   - contact sheet at 6 fps;
+   - stills at each cut;
+   - caption never over a face;
+   - badge never over a face;
+   - voice and picture match;
+   - loudness -14 LUFS.
+4. The delivery lists what was checked and what was rejected.
+
+## 11. Costs
+- Gemini: Ryan's Google AI Pro plan (web app).
+- Grok: Ryan's X Premium plan.
+- ElevenLabs: about 230 characters per level.
+- Higgsfield: 0.
+
+## 12. Format lessons: "Every Level of…" (measured 2026-12-03, long-video thread)
+Take the method, never the look or the words: our version is anime, with a sly comic narrator and a cast that returns.
+Measured on Baldy POV "Every Level of a Hacker" (25:09, 309K), "Your Life at Every Level of a Day Trader" (20:42, 776K) and "Your Life as Every Level of a Stormchaser" (17:56, 344K on a 2.8K-sub channel), with vidIQ transcripts and timestamps:
+1. **Length:** 15–27 min for the hits (the format's breakouts sit at 15–21). Our first film is a 12-min test; the next ones aim for 15–20.
+2. **Levels:** 6–10 levels. Each lasts 2–3 min and they get slightly longer toward the end (Hacker 2:07 → 3:11; Stormchaser 2:09 → ~3:30). The last level is the longest.
+3. **Level opener:** said aloud: "Level N, the [title]." Then the age or situation right away ("You are 15 now." / "You're 19."), then one identity line ("You're not a storm chaser yet. You're just…").
+4. **Level shape:** a concrete scene, the skill or technique explained simply with specific numbers ($4,000, 140,000 miles, 50 % in 45 days), a payoff, then a **foreshadowing last line** ("You got lucky today. You just don't know how lucky yet." / "It's the happiest you'll be in this whole story"). The level ends on that line, not on a lesson.
+5. **Cold open:** Day Trader uses 66 s of vivid 2nd-person scene before Level 1. Hacker and Stormchaser start straight on "Level one". Ours: 20 s flash-forward that promises the ladder, then Level 1.
+6. **Running thread:** 2–4 people who come back and age with you (sister, wife, mentor Dale…), objects that come back (the humming computer, the window), and a mentor who warns you. Ours: Velvetta (mentor), Tetsu, Zenibako, Mokume, the coin, the teacup.
+7. **Arc:** light and curious at first, darker after the midpoint (the line gets crossed), a reckoning, then an **ending that loops** to a new kid at Level 1 ("Somewhere, right now, a 12-year-old…").
+8. **Voice:** one calm narrator, 2nd person, short sentences, ~170–180 words a minute when speaking, very short pauses, serious and sensory. Ours: Will, sly, ~159 wpm while speaking (atempo 1.1). We keep his slightly slower, playful tone (it is our signature, and Ryan approved it), but we keep the gaps between sentences short (≤ 0.25 s). Longer pauses only on a gag or an emotional beat.
+9. **Ending ask:** Stormchaser ends with "If this is you, drop it in the comments. Subscribe…". Ours: one line, "Which level would have fooled you? Tell me in the comments."
+10. **Packaging:** the format phrase plus a concrete word people search ("Every Level of a Scammer" beats "Con Artist" about 27× in US searches). Thumbnails: before/after split, or a first-person brag ("I SOLD A TOWER I DIDN'T OWN"), or the LVL 1/5/10 triptych. Details in `lf01-every-level-con-artist/package.md`.
+11. **Our own additions:** "the tell" (one line per level on how not to get fooled; it keeps the video on the side of explaining scams), the LEVEL coin card, an anime cast, Grok action beats, comic running gags.
+12. **Look of the competition (measured 2026-12-03, `references.md`):** the 10 biggest hits all use the same 2D "ball-head" cartoon on still images with slow camera moves. Nobody does anime: our anime, our acting faces and our Grok moments are our edge. Do not copy their look.
+13. **Topics that win:** crime and hidden-world ranks (Mafia, Yakuza, North Korea army, money launderer: 180K–930K, often on channels under 16K subs). Pick next topics from that family first (yakuza already done by others: give it our own angle).
+14. **Length target after LF01:** 20–25 min, like the hits (the 12-min LF01 is a test).
+15. **Thumbnail families that work:** one big expressive face in a lit set; a money jump ($17,500 → $111,000); a first-person brag; the LVL 1/5/10 triptych.

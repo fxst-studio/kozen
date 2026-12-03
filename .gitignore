@@ -1,0 +1,14 @@
+# Heavy media stays in /mnt/project-files/kozen-flip and on the Legion (Desktop\Kozen)
+*.mp4
+*.mp3
+*.wav
+*.png
+*.jpg
+*.ttf
+out*/
+grok/
+img/
+audio/
+check/
+stills*/
+__pycache__/
