@@ -101,3 +101,16 @@ Measured on Baldy POV "Every Level of a Hacker" (25:09, 309K), "Your Life at Eve
 13. **Topics that win:** crime and hidden-world ranks (Mafia, Yakuza, North Korea army, money launderer: 180K–930K, often on channels under 16K subs). Pick next topics from that family first (yakuza already done by others: give it our own angle).
 14. **Length target after LF01:** 20–25 min, like the hits (the 12-min LF01 is a test).
 15. **Thumbnail families that work:** one big expressive face in a lit set; a money jump ($17,500 → $111,000); a first-person brag; the LVL 1/5/10 triptych.
+16. **Transcript study of 10 hits (2026-12-03, `research/every-level-transcripts.md`, weak evidence: 10 videos, no retention data):**
+   - 9/10 say "Level one" at 0 s (Day Trader, 776K, is the exception with a 66 s intro). Ours: a 12 s promise, then Level one by ~14 s. Never longer.
+   - Age stated within 5 s of every level opener; it is the progress bar.
+   - The 500K+ crime/career hits have 10 levels of ~2:20 (24–27 min), the last level longest. 5–6 levels = the weakest videos. Next films: 10 levels.
+   - Every level ends on a quotable line (foreshadow, one-word verdict, or maxim). First foreshadow before 2:15, then one every 2–3 min.
+   - A real number, place or date every 15–30 s; the 600K+ hits are the densest. Generic ("maybe South Philadelphia…") = half the views.
+   - 3–6 named characters set up in levels 1–3 and paid off together near the end; one object that comes back 3–5 times.
+   - The climb is a fall; the top is the loneliest level. 7/10 end on a new beginner with the details of minute 1.
+   - Almost no calls to action (one mid-video ask after level 3 on POVrank only; 1/10 at the end). Ours: one line at the very end.
+   - Pace is NOT a factor (160–175 wpm for hits and misses).
+   - Our open lanes (nobody does them): a cast that returns across videos, a joke every 20–30 s, characters who answer back, a visible game layer (LEVEL coin, counters), a twist ending instead of "the cycle continues".
+17. **Script gate:** every script is scored by a fresh independent reviewer (hook, each level, clarity, payoffs, rhythm). Nothing below 9 goes to images; fix and re-score with a NEW reviewer.
+

@@ -17,3 +17,6 @@ Every historical claim said in the narration, with where it comes from. Kozen's 
 | 8 | Two-headed coin | fiction (a trick coin; no historical claim made) | — |
 
 Rule kept: the video explains how each con works and ends every level with "the tell" (how not to fall for it). No step-by-step instructions beyond what police warnings and encyclopedias already describe.
+
+## Added v2.3 (2026-12-03)
+- L5 "The Sting" (1973), set in the big-store/wire world, won Best Picture at the 46th Academy Awards (April 1974). Source: Wikipedia "The Sting" / Academy Awards database. Confidence: high.

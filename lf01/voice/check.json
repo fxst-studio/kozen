@@ -1,45 +1,33 @@
 [
  {
   "id": "LC_01",
-  "score": 0.828,
-  "dur": 6.0,
-  "stt": "This coin has landed heads every single time you flipped it for 46 years."
+  "score": 0.915,
+  "dur": 9.74,
+  "stt": "You're a scammer. By 60, you'll have sold a box that prints money, a clock tower you don't own, and a fund that 10,000 people beg to get into."
  },
  {
   "id": "LC_02",
   "score": 1.0,
-  "dur": 2.44,
-  "stt": "Tonight, a policeman is going to catch it."
+  "dur": 2.97,
+  "stt": "One man will lose his money at every single level."
  },
  {
   "id": "LC_03",
-  "score": 1.0,
-  "dur": 6.0,
-  "stt": "Before that, eight levels, from three cups on a crate to a clock tower you don't own."
- },
- {
-  "id": "LC_04",
-  "score": 1.0,
-  "dur": 1.91,
-  "stt": "You'll sell a box that prints money."
- },
- {
-  "id": "LC_05",
-  "score": 0.842,
-  "dur": 3.18,
-  "stt": "You'll make 10,000 people rich, then ruin them all."
- },
- {
-  "id": "LC_06",
-  "score": 1.0,
-  "dur": 2.83,
-  "stt": "And one man will lose his money at every single step."
+  "score": 0.909,
+  "dur": 7.5,
+  "stt": "And this coin, it lands heads every time. Tonight, a cop finally catches it in mid-air."
  },
  {
   "id": "L1_01",
   "score": 1.0,
   "dur": 6.89,
   "stt": "Mokume squeezes. The ball drops from between your fingers and bounces on the crate. Everybody stares."
+ },
+ {
+  "id": "L1_01b",
+  "score": 1.0,
+  "dur": 5.11,
+  "stt": "Poor Mr. Zenibako. In Japanese, his name means money box."
  },
  {
   "id": "L1_02",
@@ -50,8 +38,8 @@
  {
   "id": "L1_03",
   "score": 1.0,
-  "dur": 7.03,
-  "stt": "You found it in a gutter behind the fish market. Real gold, too heavy to be real. You keep it anyway."
+  "dur": 4.7,
+  "stt": "You found it in a gutter behind the fish market. Probably fake. You keep it anyway."
  },
  {
   "id": "L1_04",
@@ -73,27 +61,21 @@
  },
  {
   "id": "L1_07",
-  "score": 0.938,
-  "dur": 5.9,
-  "stt": "Makume is very tall and very slow around corners. You lose him in the laundry lines."
+  "score": 1.0,
+  "dur": 9.41,
+  "stt": "Mokume is very tall and very slow around corners. You lose him in the laundry lines. From now on, he'll always be one minute behind you."
  },
  {
   "id": "L1_08",
   "score": 1.0,
-  "dur": 11.29,
-  "stt": "The tell. If a street game looks easy to win, the winners are part of the game. The two men who won before Zenibako, your friends, they gave the money back after."
+  "dur": 11.3,
+  "stt": "The tell. If a street game looks easy to win, the winners are part of the game. Those two lucky winners before him, your friends, their winnings were your money all along."
  },
  {
   "id": "L1_09",
   "score": 1.0,
   "dur": 3.52,
   "stt": "Everyone thinks the coin is lucky. You let them."
- },
- {
-  "id": "L2_01",
-  "score": 0.929,
-  "dur": 5.65,
-  "stt": "An envelope of cash lands at Mr. Zenabacco's feet. \"Don't touch it. It's yours.\""
  },
  {
   "id": "L2_02",
@@ -104,8 +86,14 @@
  {
   "id": "L2_03",
   "score": 1.0,
-  "dur": 14.84,
-  "stt": "Pinky Tetsu, the size of a vending machine, drinks tea from a cup made for a doll, cries at sad commercials. When you told him the plan, he asked if anyone gets hurt. You said, \"Only their pride.\""
+  "dur": 5.85,
+  "stt": "Pinky Tetsu, the size of a vending machine, drinks tea from a cup made for a doll."
+ },
+ {
+  "id": "L2_01",
+  "score": 1.0,
+  "dur": 4.62,
+  "stt": "You drop a fat envelope of cash on the sidewalk. It's bait."
  },
  {
   "id": "L2_04",
@@ -122,8 +110,8 @@
  {
   "id": "L2_06",
   "score": 1.0,
-  "dur": 11.03,
-  "stt": "Zenibako runs to the bank. He hands over his good faith money. Tetsu hands him the envelope to hold. One quick swap, and Zenibako is holding an envelope full of newspaper."
+  "dur": 12.47,
+  "stt": "Zenibako runs to the bank and hands over his good faith money. Tetsu gives him the envelope to keep safe. Same envelope? No. Tetsu swapped it. Zenibako is guarding newspaper."
  },
  {
   "id": "L2_07",
@@ -146,8 +134,8 @@
  {
   "id": "L2_10",
   "score": 1.0,
-  "dur": 4.83,
-  "stt": "That night, Tetsu buys Zenibako a fruit basket. He doesn't sign the card."
+  "dur": 14.24,
+  "stt": "Tetsu cries at sad commercials. When you told him the plan, he asked if anyone gets hurt. You said, \"Only their pride.\" That night, he buys Zenibako a fruit basket. No card."
  },
  {
   "id": "L2_11",
@@ -158,8 +146,8 @@
  {
   "id": "L2_12",
   "score": 1.0,
-  "dur": 2.66,
-  "stt": "Level three, the actor."
+  "dur": 3.72,
+  "stt": "Level three, the actor. Now you need a costume."
  },
  {
   "id": "L3_01",
@@ -211,9 +199,9 @@
  },
  {
   "id": "L3_09",
-  "score": 0.857,
-  "dur": 2.61,
-  "stt": "The violin was worth 50 dollars. Heads."
+  "score": 0.895,
+  "dur": 9.1,
+  "stt": "The violin was worth 50 dollars. Outside, you flip the coin. Heads. Mokume reaches the cafe one minute later."
  },
  {
   "id": "L3_10",
@@ -235,9 +223,9 @@
  },
  {
   "id": "L3_13",
-  "score": 0.75,
-  "dur": 1.84,
-  "stt": "Level 4, the inventor."
+  "score": 0.889,
+  "dur": 4.81,
+  "stt": "Level 4, The Inventor. Time to sell a miracle."
  },
  {
   "id": "L4_01",
@@ -289,15 +277,15 @@
  },
  {
   "id": "L4_09",
-  "score": 1.0,
-  "dur": 4.01,
-  "stt": "He keeps the note in his coat. From now on, it's personal."
+  "score": 0.889,
+  "dur": 4.2,
+  "stt": "He keeps the note in his coat. He'll carry it for 38 years."
  },
  {
   "id": "L4_10",
-  "score": 0.75,
-  "dur": 2.04,
-  "stt": "Level 5. The crew."
+  "score": 1.0,
+  "dur": 5.4,
+  "stt": "Level five, the crew. This time, you build a whole fake world."
  },
  {
   "id": "L5_01",
@@ -308,26 +296,32 @@
  {
   "id": "L5_02",
   "score": 1.0,
-  "dur": 2.16,
-  "stt": "Everything is fake except the mark."
+  "dur": 4.83,
+  "stt": "Everything is fake except the mark. That's what con men call the victim."
  },
  {
   "id": "L5_03",
-  "score": 0.938,
-  "dur": 13.89,
-  "stt": "You are 25, and Velveeta's whole crew works for you tonight. Con men called this the big store. The most famous version, The Wire, made its name in the early 1900s, a whole fake parlor built for one single victim."
+  "score": 0.915,
+  "dur": 10.75,
+  "stt": "You are 25, and Velveeta's whole crew works for you tonight. Real con men called this the big store, a whole fake betting parlor built for one single victim."
+ },
+ {
+  "id": "L5_03b",
+  "score": 1.0,
+  "dur": 4.78,
+  "stt": "Hollywood later turned it into The Sting, Best Picture 1974."
  },
  {
   "id": "L5_04",
-  "score": 0.96,
-  "dur": 6.63,
-  "stt": "You tell Mr. Zenobaco you have a friend at the telegraph office who can delay the race results. You'll know the winner before you bet."
+  "score": 0.945,
+  "dur": 7.51,
+  "stt": "You tell Zinni Bacco your cousin at the telegraph office holds the race results for three minutes, long enough to bet on a horse that has already won."
  },
  {
   "id": "L5_05",
   "score": 1.0,
-  "dur": 7.94,
-  "stt": "You let him win. Small, then bigger. The crowd cheers. Tetsu pours him tea from the tiny pink cup."
+  "dur": 8.8,
+  "stt": "You let him win. Small, then bigger. The crowd cheers. Tetsu brings him tea, sipping from his tiny pink cup."
  },
  {
   "id": "L5_06",
@@ -367,20 +361,20 @@
  },
  {
   "id": "L5_12",
-  "score": 0.75,
-  "dur": 1.86,
-  "stt": "Level 6, the official."
+  "score": 0.923,
+  "dur": 5.6,
+  "stt": "Level 6, the official. You're about to sell something that isn't for sale."
  },
  {
   "id": "L6_01",
   "score": 1.0,
-  "dur": 6.24,
-  "stt": "The city's old clock tower is rusting. Repairs cost too much. That's all you need to read."
+  "dur": 6.71,
+  "stt": "You're going to sell the city's clock tower. All you need is a rumor. It's rusting, and repairs cost too much."
  },
  {
   "id": "L6_02",
   "score": 0.957,
-  "dur": 12.39,
+  "dur": 14.35,
   "stt": "You are 31. Fake letterhead, a fancy hotel, five scrap dealers, and one secret. The city will tear the tower down and sell it for scrap. Tell no one, or the public will riot."
  },
  {
@@ -428,8 +422,8 @@
  {
   "id": "L6_10",
   "score": 1.0,
-  "dur": 5.88,
-  "stt": "He's too ashamed to report it. No report, no case. Mokume can only watch."
+  "dur": 10.9,
+  "stt": "He's too ashamed to report it. No report, no case. Mokume reaches the hotel one minute after you check out. On the steps, you flip the coin. Heads."
  },
  {
   "id": "L6_11",
@@ -439,9 +433,9 @@
  },
  {
   "id": "L6_12",
-  "score": 0.75,
-  "dur": 2.13,
-  "stt": "Level 7, the millionaire."
+  "score": 0.923,
+  "dur": 5.12,
+  "stt": "Level 7, the millionaire. This time, the marks line up around the block."
  },
  {
   "id": "L7_01",
@@ -470,14 +464,14 @@
  {
   "id": "L7_05",
   "score": 1.0,
-  "dur": 12.64,
-  "stt": "Velvetta comes to see you. She doesn't sit down. Little cons have an exit. This one only has an end. She leaves her diamond pin on your desk. You never see her parlor open again."
+  "dur": 13.53,
+  "stt": "Velvetta comes to see you. She doesn't sit down. \"Little cons have an exit. This one only has an end.\" She takes back the diamond pin she gave you. You never see her parlor open again."
  },
  {
   "id": "L7_06",
-  "score": 0.842,
-  "dur": 12.35,
-  "stt": "A newspaper does the math. In 1920, a reporter did it on Ponzi. To pay everyone, he'd have needed 160 million postal coupons. About 27,000 existed."
+  "score": 1.0,
+  "dur": 9.25,
+  "stt": "A reporter does the math. To pay everyone what you promised, you'd need more money than exists in the whole city. Charles Ponzi got caught by that exact math."
  },
  {
   "id": "L7_07",
@@ -529,9 +523,9 @@
  },
  {
   "id": "L8_01",
-  "score": 0.857,
-  "dur": 5.73,
-  "stt": "You are 60. Gray hair, red sneakers, a tiny noodle stand by the harbor."
+  "score": 0.868,
+  "dur": 10.49,
+  "stt": "You are 60. Gray hair, red sneakers, a tiny noodle stand by the harbor. Tonight, someone you haven't seen in 25 years is coming for dinner."
  },
  {
   "id": "L8_02",
@@ -548,8 +542,8 @@
  {
   "id": "L8_04",
   "score": 1.0,
-  "dur": 7.45,
-  "stt": "Your best customer is a little round old man with a monocle. One night, you slide him an envelope for the violin."
+  "dur": 9.44,
+  "stt": "Your best customer is a little round old man with a monocle. One night, you slide him an envelope for the violin and the box and the tower."
  },
  {
   "id": "L8_05",
@@ -578,14 +572,14 @@
  {
   "id": "L8_09",
   "score": 1.0,
-  "dur": 9.27,
-  "stt": "He puts a letter on the counter, purple paper, a diamond pressed into the wax. \"He's ready to stop,\" it says. \"Go easy on him.\""
+  "dur": 7.04,
+  "stt": "He puts a purple letter on the counter, a diamond pressed into the wax. He's ready to stop. Go easy on him."
  },
  {
   "id": "L8_10",
-  "score": 1.0,
-  "dur": 4.47,
-  "stt": "Velvetta. Once at the start, once at the end."
+  "score": 0.9,
+  "dur": 5.97,
+  "stt": "Velvetta. She found you at 19. She never stopped watching."
  },
  {
   "id": "L8_11",

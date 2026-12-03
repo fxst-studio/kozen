@@ -2,37 +2,27 @@
  {
   "id": "LC_01",
   "voice": "will",
-  "text": "[mischievously] This coin has landed heads every single time you've flipped it. For forty-six years."
+  "text": "[mischievously] You're a scammer. By sixty, you'll have sold a box that prints money… a clock tower you don't own… and a fund that ten thousand people beg to get into."
  },
  {
   "id": "LC_02",
   "voice": "will",
-  "text": "[mischievously] Tonight, a policeman is going to catch it."
+  "text": "One man will lose his money at every single level."
  },
  {
   "id": "LC_03",
   "voice": "will",
-  "text": "Before that: eight levels. From three cups on a crate\u2026 to a clock tower you don't own."
- },
- {
-  "id": "LC_04",
-  "voice": "will",
-  "text": "You'll sell a box that prints money."
- },
- {
-  "id": "LC_05",
-  "voice": "will",
-  "text": "You'll make ten thousand people rich, then ruin them all."
- },
- {
-  "id": "LC_06",
-  "voice": "will",
-  "text": "And one man will lose his money at every single step."
+  "text": "[mischievously] And this coin? It lands heads. Every time. Tonight, a cop finally catches it in midair."
  },
  {
   "id": "L1_01",
   "voice": "will",
   "text": "Mokume squeezes. The ball drops from between your fingers and bounces on the crate. Everybody stares."
+ },
+ {
+  "id": "L1_01b",
+  "voice": "will",
+  "text": "[mischievously] Poor Mr. Zenibako. In Japanese, his name means \"money box\"."
  },
  {
   "id": "L1_02",
@@ -42,7 +32,7 @@
  {
   "id": "L1_03",
   "voice": "will",
-  "text": "You found it in a gutter behind the fish market. Real gold. Too heavy to be real. You keep it anyway."
+  "text": "You found it in a gutter behind the fish market. Probably fake. You keep it anyway."
  },
  {
   "id": "L1_04",
@@ -62,22 +52,17 @@
  {
   "id": "L1_07",
   "voice": "will",
-  "text": "Mokume is very tall, and very slow around corners. You lose him in the laundry lines."
+  "text": "Mokume is very tall, and very slow around corners. You lose him in the laundry lines. From now on, he'll always be one minute behind you."
  },
  {
   "id": "L1_08",
   "voice": "will",
-  "text": "[beat] The tell: if a street game looks easy to win, the winners are part of the game. The two men who \"won\" before Zenibako? Your friends. They gave the money back after."
+  "text": "[beat] The tell: if a street game looks easy to win, the winners are part of the game. Those two lucky winners before him? Your friends. Their winnings were your money all along."
  },
  {
   "id": "L1_09",
   "voice": "will",
   "text": "[mischievously] Everyone thinks the coin is lucky. You let them."
- },
- {
-  "id": "L2_01",
-  "voice": "will",
-  "text": "[mischievously] An envelope of cash lands at Mr. Zenibako's feet. Don't touch it. It's yours."
  },
  {
   "id": "L2_02",
@@ -87,7 +72,12 @@
  {
   "id": "L2_03",
   "voice": "will",
-  "text": "Pinky Tetsu. The size of a vending machine. Drinks tea from a cup made for a doll. Cries at sad commercials. When you told him the plan, he asked if anyone gets hurt. You said, \"Only their pride.\""
+  "text": "Pinky Tetsu. The size of a vending machine. Drinks tea from a cup made for a doll."
+ },
+ {
+  "id": "L2_01",
+  "voice": "will",
+  "text": "[mischievously] You drop a fat envelope of cash on the sidewalk. It's bait."
  },
  {
   "id": "L2_04",
@@ -102,7 +92,7 @@
  {
   "id": "L2_06",
   "voice": "will",
-  "text": "Zenibako runs to the bank. He hands over his good-faith money. Tetsu hands him the envelope to hold. One quick swap, and Zenibako is holding an envelope full of newspaper."
+  "text": "Zenibako runs to the bank and hands over his good-faith money. Tetsu gives him the envelope to keep safe. Same envelope? No. Tetsu swapped it. Zenibako is guarding newspaper."
  },
  {
   "id": "L2_07",
@@ -122,7 +112,7 @@
  {
   "id": "L2_10",
   "voice": "will",
-  "text": "That night, Tetsu buys Zenibako a fruit basket. He doesn't sign the card."
+  "text": "[softly] Tetsu cries at sad commercials. When you told him the plan, he asked if anyone gets hurt. You said, \"Only their pride.\" That night, he buys Zenibako a fruit basket. No card."
  },
  {
   "id": "L2_11",
@@ -132,12 +122,12 @@
  {
   "id": "L2_12",
   "voice": "will",
-  "text": "Level three. The actor."
+  "text": "Level three. The actor. Now you need a costume."
  },
  {
   "id": "L3_01",
   "voice": "will",
-  "text": "A poor street musician walks into Mr. Zenibako's caf\u00e9, orders soup, and \"forgets\" his wallet."
+  "text": "A poor street musician walks into Mr. Zenibako's café, orders soup, and \"forgets\" his wallet."
  },
  {
   "id": "L3_02",
@@ -177,7 +167,7 @@
  {
   "id": "L3_09",
   "voice": "will",
-  "text": "The violin was worth fifty dollars. Heads."
+  "text": "The violin was worth fifty dollars. Outside, you flip the coin. Heads. Mokume reaches the café one minute later."
  },
  {
   "id": "L3_10",
@@ -197,7 +187,7 @@
  {
   "id": "L3_13",
   "voice": "will",
-  "text": "Level four. The inventor."
+  "text": "Level four. The inventor. Time to sell a miracle."
  },
  {
   "id": "L4_01",
@@ -242,12 +232,12 @@
  {
   "id": "L4_09",
   "voice": "will",
-  "text": "He keeps the note in his coat. From now on, it's personal."
+  "text": "He keeps the note in his coat. He'll carry it for thirty-eight years."
  },
  {
   "id": "L4_10",
   "voice": "will",
-  "text": "Level five. The crew."
+  "text": "Level five. The crew. This time, you build a whole fake world."
  },
  {
   "id": "L5_01",
@@ -257,22 +247,27 @@
  {
   "id": "L5_02",
   "voice": "will",
-  "text": "Everything is fake except the mark."
+  "text": "Everything is fake except the mark. That's what con men call the victim."
  },
  {
   "id": "L5_03",
   "voice": "will",
-  "text": "You are twenty-five, and Velvetta's whole crew works for you tonight. Con men called this \"the big store.\" The most famous version, the wire, made its name in the early 1900s: a whole fake parlor built for one single victim."
+  "text": "You are twenty-five, and Velvetta's whole crew works for you tonight. Real con men called this \"the big store\": a whole fake betting parlor, built for one single victim."
+ },
+ {
+  "id": "L5_03b",
+  "voice": "will",
+  "text": "Hollywood later turned it into The Sting. Best Picture, 1974."
  },
  {
   "id": "L5_04",
   "voice": "will",
-  "text": "You tell Mr. Zenibako you have a friend at the telegraph office who can delay the race results. You'll know the winner before you bet."
+  "text": "You tell Zenibako your cousin at the telegraph office holds the race results for three minutes. Long enough to bet on a horse that has already won."
  },
  {
   "id": "L5_05",
   "voice": "will",
-  "text": "You let him win. Small, then bigger. The crowd cheers. Tetsu pours him tea from the tiny pink cup."
+  "text": "You let him win. Small, then bigger. The crowd cheers. Tetsu brings him tea, sipping from his tiny pink cup."
  },
  {
   "id": "L5_06",
@@ -307,17 +302,17 @@
  {
   "id": "L5_12",
   "voice": "will",
-  "text": "Level six. The official."
+  "text": "Level six. The official. You're about to sell something that isn't for sale."
  },
  {
   "id": "L6_01",
   "voice": "will",
-  "text": "The city's old clock tower is rusting. Repairs cost too much. That's all you need to read."
+  "text": "You're going to sell the city's clock tower. All you need is a rumor: it's rusting, and repairs cost too much."
  },
  {
   "id": "L6_02",
   "voice": "will",
-  "text": "You are thirty-one. Fake letterhead, a fancy hotel, five scrap dealers, and one secret: the city will tear the tower down and sell it for scrap. Tell no one, or the public will riot."
+  "text": "You are thirty-one. Fake letterhead. A fancy hotel. Five scrap dealers. And one secret: the city will tear the tower down and sell it for scrap. Tell no one, or the public will riot."
  },
  {
   "id": "L6_03",
@@ -357,7 +352,7 @@
  {
   "id": "L6_10",
   "voice": "will",
-  "text": "He's too ashamed to report it. No report, no case. Mokume can only watch."
+  "text": "He's too ashamed to report it. No report, no case. Mokume reaches the hotel one minute after you check out. On the steps, you flip the coin. Heads."
  },
  {
   "id": "L6_11",
@@ -367,7 +362,7 @@
  {
   "id": "L6_12",
   "voice": "will",
-  "text": "Level seven. The millionaire."
+  "text": "Level seven. The millionaire. This time, the marks line up around the block."
  },
  {
   "id": "L7_01",
@@ -392,12 +387,12 @@
  {
   "id": "L7_05",
   "voice": "will",
-  "text": "Velvetta comes to see you. She doesn't sit down. \"Little cons have an exit. This one only has an end.\" She leaves her diamond pin on your desk. You never see her parlor open again."
+  "text": "Velvetta comes to see you. She doesn't sit down. \"Little cons have an exit. This one only has an end.\" She takes back the diamond pin she gave you. You never see her parlor open again."
  },
  {
   "id": "L7_06",
   "voice": "will",
-  "text": "A newspaper does the math. In 1920, a reporter did it on Ponzi: to pay everyone, he'd have needed a hundred and sixty million postal coupons. About twenty-seven thousand existed."
+  "text": "A reporter does the math. To pay everyone what you promised, you'd need more money than exists in the whole city. Charles Ponzi got caught by that exact math."
  },
  {
   "id": "L7_07",
@@ -442,7 +437,7 @@
  {
   "id": "L8_01",
   "voice": "will",
-  "text": "You are sixty. Grey hair. Red sneakers. A tiny noodle stand by the harbor."
+  "text": "You are sixty. Grey hair. Red sneakers. A tiny noodle stand by the harbor. Tonight, someone you haven't seen in twenty-five years is coming for dinner."
  },
  {
   "id": "L8_02",
@@ -457,7 +452,7 @@
  {
   "id": "L8_04",
   "voice": "will",
-  "text": "Your best customer is a little round old man with a monocle. One night you slide him an envelope. \"For the violin.\""
+  "text": "Your best customer is a little round old man with a monocle. One night you slide him an envelope. \"For the violin. And the box. And the tower.\""
  },
  {
   "id": "L8_05",
@@ -482,12 +477,12 @@
  {
   "id": "L8_09",
   "voice": "will",
-  "text": "He puts a letter on the counter. Purple paper, a diamond pressed into the wax. \"'He's ready to stop,' it says. 'Go easy on him.'\""
+  "text": "He puts a purple letter on the counter, a diamond pressed into the wax. \"He's ready to stop. Go easy on him.\""
  },
  {
   "id": "L8_10",
   "voice": "will",
-  "text": "[softly] Velvetta. Once at the start. Once at the end."
+  "text": "[softly] Velvetta. She found you at nineteen. She never stopped watching."
  },
  {
   "id": "L8_11",

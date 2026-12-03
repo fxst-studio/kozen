@@ -78,7 +78,7 @@ Count: ~92 Gemini images + 2 new Grok clips. Wardrobe per level in script.md hea
 | 7.3 | L7 | money in one door, out the other (diagram-like) | |
 | 7.4 | L7 | early investors celebrating | |
 | 7.5 | L7 | Velvetta standing in the office, not sitting | mouth pair |
-| 7.6 | L7 | diamond pin left on desk | |
+| 7.6 | L7 | Velvetta takes back her diamond pin | |
 | 7.7 | L7 | Velvetta's parlor closed, shutters down | |
 | 7.8 | L7 | newspaper front page: THE MATH DOESN'T WORK | text added in code |
 | 7.9 | L7 | crowd rushing back | |
