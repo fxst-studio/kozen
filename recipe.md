@@ -176,3 +176,10 @@ Measured on Baldy POV "Every Level of a Hacker" (25:09, 309K), "Your Life at Eve
     - **Hands check on every image** (Ryan 12-03: 2-08 had three hands): count the hands and the arms they belong to; any extra or detached hand = redo. Prompts for hand close-ups say "exactly TWO hands, both attached to his own arms".
     - **Sheets attached by paste, never by drag-drop** (12-03: drag-drop silently attached nothing in a new chat and 5 images came out in a western-comic style). Check the attachment thumbnails appear in the sent message.
     - **Mandatory rewatch before any delivery**: 2 fps contact sheet compared line by line with the script, speech-to-text of the mix, cut/black-frame scan, loudness check, and a timestamped defect list in the delivery. Nothing is shown to Ryan before this pass.
+30. **Ryan's v6 notes (2026-12-03), rules for every level:**
+    - **Zenibako = the original sheet** (`anime-test/cast/5-mr-zenibako.jpg`, always attached): a big, OLD (about 65) capitalist, tall dome-shaped bald head with forehead wrinkles, heavy jowls, as tall as an average man. Never "short and round", never baby-faced (the 12-03 prompt "short, round and plump" made him look like a baby in 2-01, 2-05, 2-06, 2-07 and the 4-07 clip).
+    - **Zenibako's voice**: old, cranky American voice (ElevenLabs library "Grampa Werthers", eleven_v3, stability 0.3), not Bill.
+    - **Every level card works like Level 1**: the coin is thrown, spins big in the middle, then flies to the top-left corner (`'spin'` badge), with a coin sound. Level 1 card before 0:15 even if it means cutting the start of an approved clip: Ryan's "j'adore" is about the style, the reference data wins.
+    - **Captions**: one phrase line, Montserrat Black, the word being spoken turns gold (karaoke), the others white; same style for the whole film (no baked captions from older renders).
+    - **No unnatural pause or swallow** inside a line: pauses inside a sentence ≤ 0.3 s.
+    - **Props in hands must read naturally** (12-03: the ball looked glued to a vertical palm): check every close-up of a hand holding something.
