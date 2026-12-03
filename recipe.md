@@ -113,4 +113,10 @@ Measured on Baldy POV "Every Level of a Hacker" (25:09, 309K), "Your Life at Eve
    - Pace is NOT a factor (160–175 wpm for hits and misses).
    - Our open lanes (nobody does them): a cast that returns across videos, a joke every 20–30 s, characters who answer back, a visible game layer (LEVEL coin, counters), a twist ending instead of "the cycle continues".
 17. **Script gate:** every script is scored by a fresh independent reviewer (hook, each level, clarity, payoffs, rhythm). Nothing below 9 goes to images; fix and re-score with a NEW reviewer.
+18. **Length, corrected (2026-12-03, `research/visual-and-length.md`):** the biggest hits of the format are **10–18 min** (Cartel 7.6M at 10:01, Italian Mafia 3.0M at 10:29, Illuminati 2.2M at 14:12, CIA Black Ops 2.7M at 17:54 on a 7.9K channel). The 20–27 min ones top out at 930K. **Our standard: 12–15 min, 10–13 levels of ~1–1:30 each.** This replaces items 1, 3, 14 and the "10 levels, 24–27 min" line of item 16.
+19. **Captions (long video):** split data (3 of 5 watched hits always burn captions, Baldy and Illuminati 2.2M never). Ours: **no burned-in captions in the long video**; numbers, names and key words pop on screen as short text (like "$400", "3 DAYS LATER"), plus a clean .srt uploaded to YouTube. Shorts keep burned-in captions.
+20. **Pace of images:** hits change shot every **3–5 s** (Illuminati 1.5–3 s); never longer than ~6 s. Every shot moves (slow push, pan; a fast zoom or shake on a reveal). With Gemini stills: use each image 2–3 times (wide, then a close crop, then a detail) so ~90 images give ~200 shots.
+21. **Level card:** 1–3 s, every level (ours = the LEVEL coin spin + title). No mid-video subscribe card.
+22. **Sound:** a constant music bed under the whole video, mood shifting with the arc; SFX on actions and reveals (whoosh, phone buzz, coin ring, bass drop on twists). Illuminati uses heavy SFX; the quieter ones use few.
+23. **Thumbnail template of the 2M+ hits:** one drawn character on a white background, curved arrow, 2–3 handwritten words, one of them red ("Dead Man Walking"). Ours: Kozen in anime style with his gold coin, our own words and colours.
 

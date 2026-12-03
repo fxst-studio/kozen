@@ -49,3 +49,7 @@ Not made for kids. Altered/synthetic content: animated characters are not realis
 
 ## Shorts cut from it
 One per level (~60–90 s), each opening on the level's strongest image and ending on its "tell" line. Order to post: L6 (selling the tower), L1, L4 (money box), L7 (Ponzi), L2, then the rest.
+
+
+## Update 2026-12-03 (thumbnails of the 2M–7.6M hits, `../research/visual-and-length.md`)
+New main thumbnail = the template that 5 of the 6 biggest hits share, in our anime style: Kozen (age ~35, white suit) half-body on a clean white background holding up the gold coin, a curved hand-drawn arrow pointing at him, 2 handwritten words with one in red: **"Always HEADS"** (red = HEADS). Test B (YouTube Test & Compare): "Never CAUGHT". The former A (before/after split) becomes C.
