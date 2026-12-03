@@ -23,6 +23,7 @@ Before using any Gemini image, check:
 - the coin is visible when the story needs it;
 - hands have five fingers;
 - no stray text;
+- **believable grip** on any held object (ball, coin, cup) (Ryan, 12-03 06:57Z: "on dirait que c'est fake"): fingers wrap around it or pinch it with visible contact, the object is at the right scale, and it is never balanced or floating on a fingertip. Check it on the still and on every Grok frame at 6 fps;
 - **no duplicated props**. For example, Zenibako's double monocle was caught in v3 and fixed with a Gemini edit.
 
 Fix a failing image with a targeted Gemini edit ("keep everything identical, fix only X"). List every reject in the delivery.
