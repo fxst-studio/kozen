@@ -173,4 +173,6 @@ Measured on Baldy POV "Every Level of a Hacker" (25:09, 309K), "Your Life at Eve
     - Music: v4 level; mood changes per act; drops out ~0.5 s before a reveal.
     - Retention devices every level: an open loop at the start, a cliffhanger line at the end of each level, a callback to an earlier detail, one visual surprise, one joke or irony.
     - Characters: one look per character for the whole film (Mokume always hat + toothpick); age per level from the age sheet (Kozen 14 in L1, 16 in L2…).
+    - **Hands check on every image** (Ryan 12-03: 2-08 had three hands): count the hands and the arms they belong to; any extra or detached hand = redo. Prompts for hand close-ups say "exactly TWO hands, both attached to his own arms".
+    - **Sheets attached by paste, never by drag-drop** (12-03: drag-drop silently attached nothing in a new chat and 5 images came out in a western-comic style). Check the attachment thumbnails appear in the sent message.
     - **Mandatory rewatch before any delivery**: 2 fps contact sheet compared line by line with the script, speech-to-text of the mix, cut/black-frame scan, loudness check, and a timestamped defect list in the delivery. Nothing is shown to Ryan before this pass.
