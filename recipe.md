@@ -132,3 +132,14 @@ Measured on Baldy POV "Every Level of a Hacker" (25:09, 309K), "Your Life at Eve
    - **One image at a time, checked before it is accepted**, side by side with the sheet AND the previous shot of the same scene. Check clothes and colours, hair, props, the number of characters (Gemini adds background doubles), props held and not floating, the script (e.g. "no card" means no card), and drawing style (clean thin-line TV anime, not gritty comic). For an edit of an earlier image, describe that image exactly (costume, expression, set), because Gemini may edit the wrong one.
    - **Every delivery lists the rejected images with their reasons.**
    - Downloads: give each retry a new name (`_v2`, `_v3`), because Chrome adds " (1)" to a repeated name. Read the result from the last model response only, never from "the newest image on the page" (that grabs the attached sheet).
+
+26. **Image audit rules (independent audit 2026-12-03, `lf01-every-level-con-artist/audit/audit.md` + `audit-planche.jpg`; Ryan asked "understand our errors, don't repeat them"):**
+   - **Age:** inside one level a character is IDENTICAL (age, face, clothes). Between levels, age changes only as the script ages them, progressively, following the **age sheet** in `audit.md` (Kozen 14 → 16 → 19 → 22 → 25 → 31 → 35 → 60; Zenibako ~50 → ~80; Mokume ~40 → ~75). Every prompt states each character's age in numbers ("Kozen, 25 years old"). Make a teen Kozen sheet (14–16) and an age-60 sheet before those shots. Check at the end of each level: one strip per character with all his faces of the level side by side.
+   - **Monocle:** every prompt says "only one monocle, on his LEFT eye"; never "monocle popping/falling" (it made a second monocle).
+   - **One source file for descriptions** (`cast.txt`, copied from the sheets) with the outfit per level (L5–L7 = white suit `{KS}`); a script checks no L5–L7 prompt uses `{K}`.
+   - **New chat per level**, sheets + one clean thin-line style reference attached in the first message, max ~20 images per chat.
+   - **Sets:** each place has one named set image, attached; a shot is accepted only if its set matches the previous shot of the scene (no street in an office scene).
+   - **No edit chains for a new shot:** a new shot is a fresh request; an edit describes the source image and removes leftovers (glows, streaks, bounce marks).
+   - **8-point check per image:** face, age, clothes, signature prop (monocle side, pink cup, coin, fan), number of characters, hands, set = previous shot, script key words.
+   - **Two consecutive shots never share the same framing** (change wide / medium / close-up or angle).
+   - **Grok prompts end with** "keep the monocle on his left eye, keep every prop the same shape, no new objects"; every clip viewed at 6 fps, keep only the stable part (note the cut second).
