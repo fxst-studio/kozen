@@ -125,3 +125,10 @@ Measured on Baldy POV "Every Level of a Hacker" (25:09, 309K), "Your Life at Eve
 23. **Thumbnail template of the 2M+ hits:** one drawn character on a white background, curved arrow, 2–3 handwritten words, one of them red ("Dead Man Walking"). Ours: Kozen in anime style with his gold coin, our own words and colours.
 
 24. **No Gemini mark on screen (2026-12-03):** every image and thumbnail is checked for a visible Gemini logo or sparkle in the corners (crop/reframe if any). Checked on the first LF01 images: none visible (canvas download of the full-size image).
+
+25. **Image QA, strict (Ryan 12-03 night; never repeat):**
+   - **Character descriptions are copied word for word from the sheets** (`anime-test/cast/fiches-personnages.jpg`), never paraphrased or written from memory. Errors on 12-03: "egg-shaped" Zenibako (sheet = normal round head), Mokume with a cigarette (sheet = toothpick), Velvetta with no grey bun, hairpins or glasses. A wrong word in the description gives a wrong character in every image.
+   - **The character's sheet is attached to every request** (drag the sheet images into the Gemini input), never "as earlier in this chat": a long chat drifts and Gemini forgets the design after ~25 images. Say they are our own original characters; without that line Gemini refused once ("third-party content").
+   - **One image at a time, checked before it is accepted**, side by side with the sheet AND the previous shot of the same scene. Check clothes and colours, hair, props, the number of characters (Gemini adds background doubles), props held and not floating, the script (e.g. "no card" means no card), and drawing style (clean thin-line TV anime, not gritty comic). For an edit of an earlier image, describe that image exactly (costume, expression, set), because Gemini may edit the wrong one.
+   - **Every delivery lists the rejected images with their reasons.**
+   - Downloads: give each retry a new name (`_v2`, `_v3`), because Chrome adds " (1)" to a repeated name. Read the result from the last model response only, never from "the newest image on the page" (that grabs the attached sheet).
