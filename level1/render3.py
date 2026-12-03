@@ -93,7 +93,7 @@ def cap(cv, words, t0, t, gold=()):
 def flash(cv, a): return Image.blend(cv, Image.new("RGB", (W, H), (255, 255, 255)), max(0, min(1, a)))
 
 # ---- signature LEVEL card: Kozen's gold coin flips in, shows LEVEL 1, flies to the corner and stays
-BADGE = (165, 165, 150)   # centre x, y, height of the corner badge
+BADGE = (172, 172, 170)   # centre x, y, height of the corner badge
 def level_card(cv, t, n=1, t0=0.25, keep=False):
     lt = t - t0
     if lt < 0: return cv

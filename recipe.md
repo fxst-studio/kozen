@@ -40,11 +40,14 @@ Fix a failing image with a targeted Gemini edit ("keep everything identical, fix
 - Voice verdict (v3): keep Will. Level 1 runs at about 120 words a minute of speech, which leaves room for the gags. Do not go faster than atempo 1.15, or the sly tone is lost.
 
 ## 6. Signature: the LEVEL coin
-- `coin.py`: gold oval koban coin with a metal gradient, bevelled rim, embossed "LEVEL" and number, gold glow and shadow.
-- At the start of each level, the coin spins in big at the centre (0.9 s, screen dimmed), then flies to the top-left corner badge (centre 165,165, height 150).
+- `coin.py` (Ryan, 12-03 06:51Z: "a real coin"): the LEVEL badge is **Kozen's own coin**, round like the one he holds in the images.
+  - Look: cel-shaded anime gold with an ink outline, a raised inner rim, a cel highlight arc, and "LEVEL" plus the number embossed.
+  - Real 3D flip: the face narrows as cos(angle), and the milled edge (the coin's thickness, with ridges) shows when it is side-on.
+  - Both sides show the same face: the coin has two heads, which matches the running gag.
+- At the start of each level, the coin spins in big at the centre (0.9 s, screen dimmed), then flies to the top-left corner badge (centre 172,172, diameter 170).
 - In the corner it sways gently, bobs 4 px, and a glint sweeps across every 4 s.
 - At the end of a level, it flips to the next number with a bounce.
-- Running gag (long-video script): Kozen always calls "Heads" and it always lands heads, because his coin has two heads (revealed at the end). Whenever **Kozen's coin** is shown in close-up, show only one face. The LEVEL badge is a separate graphic and is not that coin.
+- Running gag (long-video script): Kozen always calls "Heads" and it always lands heads, because his coin has two heads (revealed at the end). Whenever **Kozen's coin** is shown in close-up, show only one face. The LEVEL badge is drawn as that same coin, and it shows the same face on both sides.
 
 ## 7. Captions
 - One line, in ONE fixed place: bottom centre, y = 968.
@@ -120,3 +123,4 @@ Measured on Baldy POV "Every Level of a Hacker" (25:09, 309K), "Your Life at Eve
 22. **Sound:** a constant music bed under the whole video, mood shifting with the arc; SFX on actions and reveals (whoosh, phone buzz, coin ring, bass drop on twists). Illuminati uses heavy SFX; the quieter ones use few.
 23. **Thumbnail template of the 2M+ hits:** one drawn character on a white background, curved arrow, 2–3 handwritten words, one of them red ("Dead Man Walking"). Ours: Kozen in anime style with his gold coin, our own words and colours.
 
+24. **No Gemini mark on screen (2026-12-03):** every image and thumbnail is checked for a visible Gemini logo or sparkle in the corners (crop/reframe if any). Checked on the first LF01 images: none visible (canvas download of the full-size image).
