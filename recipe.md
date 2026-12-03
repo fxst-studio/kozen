@@ -143,3 +143,12 @@ Measured on Baldy POV "Every Level of a Hacker" (25:09, 309K), "Your Life at Eve
    - **8-point check per image:** face, age, clothes, signature prop (monocle side, pink cup, coin, fan), number of characters, hands, set = previous shot, script key words.
    - **Two consecutive shots never share the same framing** (change wide / medium / close-up or angle).
    - **Grok prompts end with** "keep the monocle on his left eye, keep every prop the same shape, no new objects"; every clip viewed at 6 fps, keep only the stable part (note the cut second).
+
+27. **Camera and editing rules (owner asked me to decide, 2026-12-03; tool `lf01/cams.py` on the Legion):**
+   - **Every still moves, slowly:** about 2 % per second, max 8 % per shot, eased in and out. Moves rotate (push in, pan right, pull out, pan left, tilt) and **never repeat twice in a row**; shots under 1.2 s hold still.
+   - **Shake only on an impact** (a shout, a reveal, a slam), 0.3–0.4 s, then still. Never shake on an ordinary cut, never constant (before: every tight crop shook at its cut, Ryan noticed).
+   - **Punch-in** (fast +20 % zoom in 0.15 s + short shake + white flash) only on the gag shout and on real reveals.
+   - **Hard cuts** between shots; no dissolves or wipes. Fades only at the very start and end; the level change is the coin card.
+   - **Every image matches the words spoken over it** (check the shot table line by line before rendering). A gag shot is used ONCE; a running gag ("MY MONEY!") is shown each time on the image of THAT level's loss (L2 = the newspaper envelope, cold open = the papers flying), never the same clip again.
+   - **Captions:** names checked against the cast list after every transcription (12-03: Whisper wrote "Senibako", "Makume", "Zenobacco", "Cozen"); never over a face.
+   - **Opening shot = a character, never an empty set** (Kozen with his coin).
