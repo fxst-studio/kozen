@@ -163,3 +163,14 @@ Measured on Baldy POV "Every Level of a Hacker" (25:09, 309K), "Your Life at Eve
    - **Transitions:** hard cuts only, no white flashes, never a black or stale frame between shots. Each segment owns the screen until the next one starts (`render_lf01.py` visual blocks). QA: `ffmpeg` frame-difference scan; any cut followed by another cut within 4 frames is a glitch to fix.
    - **SFX:** sparse (refs: ≤ 1–2 per minute): coin card, the shout, the odd key action.
    - Pace stays 3.5–5 s per image (refs: ~4 s).
+29. **Pacing, sound and rewatch rules (A-to-Z re-evaluation 2026-12-03, `lf01-every-level-con-artist/reevaluation-2026-12-03.md`; 5 references measured by vidIQ video watch = AI estimates, weak evidence, ranges count). Refines 28:**
+    - Images: a new image every 2.5–3.5 s on average (references 2.1–4.2 s, the two biggest 2.1–2.5 s); never more than 6 s on one image; never the same image twice within 30 s; ≥ 10 distinct images per level (~110 for 12 min).
+    - Image = line: every shot shows what its line names (object, character, emotion). A missing image is made, never replaced by another one. Checked line by line against the script on the 2 fps sheet.
+    - Voice: 155–165 words per minute; 0.25–0.5 s between lines; a real 0.7–1 s silence only before a reveal or punchline (v4: 143 wpm, 17 pauses > 1 s).
+    - Level 1 card before 0:15 (references 0–11 s).
+    - SFX: 3–5 per minute, quiet, only on visible actions (coin, cups, steps, paper, bills, door); made with ElevenLabs sound effects, never Epidemic (its licence is for Pepper Digs).
+    - Camera: keep v4 (28). At most 1–2 fast punch-ins per minute, only on a shock.
+    - Music: v4 level; mood changes per act; drops out ~0.5 s before a reveal.
+    - Retention devices every level: an open loop at the start, a cliffhanger line at the end of each level, a callback to an earlier detail, one visual surprise, one joke or irony.
+    - Characters: one look per character for the whole film (Mokume always hat + toothpick); age per level from the age sheet (Kozen 14 in L1, 16 in L2…).
+    - **Mandatory rewatch before any delivery**: 2 fps contact sheet compared line by line with the script, speech-to-text of the mix, cut/black-frame scan, loudness check, and a timestamped defect list in the delivery. Nothing is shown to Ryan before this pass.
