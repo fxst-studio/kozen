@@ -33,7 +33,7 @@ env = np.convolve(np.abs(voice), np.ones(SR // 10) / (SR // 10), 'same'); env = 
 _h = SR // 100; _e = env[:len(env) // _h * _h].reshape(-1, _h).max(1); _p = np.pad(_e, 30, mode='edge')
 _e = np.lib.stride_tricks.sliding_window_view(_p, 61).max(1); env = np.repeat(_e, _h); env = np.pad(env, (0, N - len(env)), mode='edge')   # hold the duck through short gaps between sentences (no pumping)
 env = np.convolve(env, np.ones(SR // 3) / (SR // 3), 'same')
-gain = 0.11 - 0.065 * env   # 12-03 v4: like the references ('clearly audible but low'): ~22 dB under the voice, ~16 dB in real pauses
+gain = 2.0 * (0.11 - 0.065 * env)   # Short v2: music +6 dB (was 22 dB under the voice)   # 12-03 v4: like the references ('clearly audible but low'): ~22 dB under the voice, ~16 dB in real pauses
 # v3 segment: same bed continues (v3 audio rebuilt without its old music)
 mix = voice + music * gain
 # SFX: whoosh + coin ring at every level card

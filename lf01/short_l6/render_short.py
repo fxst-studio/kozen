@@ -59,7 +59,7 @@ def cap(cv, c, t):
     d = ImageDraw.Draw(cv); f = font(74); sp = d.textlength(' ', font=f)
     ws = [(w, d.textlength(w, font=f)) for w in c['words']]; lines = [[]]; lw = 0
     for k, (w, wd) in enumerate(ws):
-        if lines[-1] and lw + sp + wd > W - 120: lines.append([]); lw = 0
+        if lines[-1] and lw + sp + wd > 800: lines.append([]); lw = 0
         lines[-1].append(k); lw += (sp if len(lines[-1]) > 1 else 0) + wd
     act = max([j for j, wt in enumerate(c['wt']) if wt <= t], default=0) if 'wt' in c else None
     bb = d.textbbox((0, 0), 'HX', font=f, stroke_width=7); lh = (bb[3] - bb[1]) + 14
@@ -71,25 +71,16 @@ def cap(cv, c, t):
             d.text((x, y - bb[1]), w, font=f, fill=col, stroke_width=7, stroke_fill=(12, 10, 18)); x += wd + sp
 _BAN = {}
 def banner(cv, t):
-    # hook title over the opening shot (no face there), then it shrinks to the LEVEL 6 coin in the corner so it never covers a face
-    T0, T1 = 3.3, 3.8
-    cv = cv.convert('RGBA')
-    if t < T1:
-        if 'full' not in _BAN:
-            b = Image.new('RGBA', (W, 560), (0, 0, 0, 0)); d = ImageDraw.Draw(b)
-            for txt, col, y in (('SELLING A TOWER', (255, 255, 255), 330), ("YOU DON'T OWN", (255, 205, 60), 432)):
-                f = font(90); tw = d.textlength(txt, font=f); d.text(((W - tw) / 2, y), txt, font=f, fill=col, stroke_width=9, stroke_fill=(12, 10, 18))
-            _BAN['full'] = b
-        a = 1.0 if t < T0 else 1 - ease((t - T0) / (T1 - T0))
-        b = _BAN['full'] if a >= 1 else Image.fromarray(__import__('numpy').array(_BAN['full'])) 
-        if a < 1:
-            al = b.getchannel('A').point(lambda v: int(v * a)); b.putalpha(al)
-        cv.alpha_composite(b)
-    p = 0 if t < T0 else ease((t - T0) / (T1 - T0))
-    h = int(lerp(118, 96, p)); c = coin(h, 6, 1.0)
-    x, y = lerp(W / 2, 110, p), lerp(250, 250, p)
-    cv.alpha_composite(c, (int(x - c.width / 2), int(y - c.height / 2)))
-    return cv.convert('RGB')
+    # v2: hook text on the opening shock only (1.5 s), no LEVEL coin (Ryan 12-04)
+    if t >= 1.5: return cv
+    if 'hook' not in _BAN:
+        b = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(b)
+        for txt, col, y in (('HE BOUGHT A TOWER', (255, 255, 255), 1110), ('FROM NOBODY', (255, 205, 60), 1222)):
+            f = font(100); tw = d.textlength(txt, font=f)
+            if tw > W - 90: f = font(int(100 * (W - 90) / tw)); tw = d.textlength(txt, font=f)
+            d.text(((W - tw) / 2, y), txt, font=f, fill=col, stroke_width=10, stroke_fill=(12, 10, 18))
+        _BAN['hook'] = b
+    cv = cv.convert('RGBA'); cv.alpha_composite(_BAN['hook']); return cv.convert('RGB')
 def flash(cv, a): return Image.blend(cv, Image.new('RGB', (W, H), (255, 255, 255)), max(0, min(1, a)))
 BX, BY, BH = 172, 172, 170
 def badge_layer(cv, t):
